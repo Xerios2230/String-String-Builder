@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "String, String Builder": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
